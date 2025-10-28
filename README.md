@@ -1,6 +1,5 @@
 # About
 
-*[⭐️ (7:21:12) | Lesson 15 | Security & Auditing](https://www.youtube.com/watch?v=wUjYK5gwNZs&t=26472s)*
 
 Learning how to use security tooling to find bugs!
 
@@ -33,8 +32,8 @@ Please install the following:
 ## Quickstart
 
 ```sh
-git clone https://github.com/PatrickAlphaC/denver-security
-cd denver-security
+git clone https://github.com/tmeechh/Audit-pratice
+cd Audit-pratice
 forge install
 ```
 
